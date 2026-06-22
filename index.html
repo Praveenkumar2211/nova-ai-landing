@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="NOVA — the autonomous intelligence layer. Build, automate and scale with an AI teammate that never sleeps." />
+    <title>NOVA · The Autonomous Intelligence Layer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23000'/%3E%3Ccircle cx='50' cy='50' r='14' fill='%2347e0ff'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <!-- ===== WebGL canvas (fixed background, robot walks here) ===== -->
+    <canvas id="webgl"></canvas>
+
+    <!-- ===== Loading overlay ===== -->
+    <div id="loader" class="loader">
+      <div class="loader__core">
+        <div class="loader__ring"></div>
+        <div class="loader__dot"></div>
+      </div>
+      <div class="loader__label">Booting NOVA<span class="loader__ellipsis">...</span></div>
+    </div>
+
+    <!-- ===== Scroll progress rail ===== -->
+    <div class="scroll-rail" aria-hidden="true"><span class="scroll-rail__fill"></span></div>
+
+    <!-- ===== Navigation ===== -->
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#hero" data-scroll>
+        <span class="nav__logo" aria-hidden="true">
+          <span class="nav__logo-core"></span>
+        </span>
+        <span class="nav__name">NOVA</span>
+      </a>
+
+      <nav class="nav__links">
+        <a href="#features" data-scroll>Platform</a>
+        <a href="#how" data-scroll>How it works</a>
+        <a href="#stats" data-scroll>Impact</a>
+        <a href="#showcase" data-scroll>Customers</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="#cta" class="btn btn--ghost" data-scroll>Sign in</a>
+        <a href="#cta" class="btn btn--primary" data-scroll>Get started</a>
+      </div>
+    </header>
+
+    <main id="content">
+      <!-- ============ 1 · HERO ============ -->
+      <section class="section section--hero" data-section="0" data-accent="#47e0ff" data-robot="wave">
+        <div class="container hero__inner">
+          <span class="pill"><span class="pill__pulse"></span> Introducing NOVA · v3</span>
+          <h1 class="display hero__title">
+            The autonomous<br /><span class="grad">intelligence layer</span><br />for modern teams.
+          </h1>
+          <p class="lede">
+            NOVA thinks, plans and ships alongside your team — automating the busywork so humans
+            stay focused on what actually moves the needle.
+          </p>
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn--primary btn--lg" data-scroll>Start building free</a>
+            <a href="#features" class="btn btn--ghost btn--lg" data-scroll>See the platform ↓</a>
+          </div>
+          <div class="hero__scroll">
+            <span>Scroll to explore</span>
+            <span class="hero__scroll-line"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 2 · FEATURES ============ -->
+      <section class="section section--right" data-section="1" data-accent="#46f0c0" data-robot="present">
+        <div class="container">
+          <header class="section__head section__head--right">
+            <span class="kicker">/ The platform</span>
+            <h2 class="display display--md">One agent.<br />Every workflow.</h2>
+            <p class="lede lede--sm">
+              NOVA plugs into your stack and takes real action — not just answers. Here's what it
+              does the moment you turn it on.
+            </p>
+          </header>
+
+          <div class="card-grid">
+            <article class="card">
+              <div class="card__icon">⬡</div>
+              <h3>Reasoning engine</h3>
+              <p>Multi-step planning with tool use, memory and self-correction across your data.</p>
+            </article>
+            <article class="card card--accent">
+              <div class="card__icon">◈</div>
+              <h3>Autonomous actions</h3>
+              <p>Connect 200+ tools. NOVA runs tasks, writes code and ships — with you in the loop.</p>
+            </article>
+            <article class="card">
+              <div class="card__icon">⟁</div>
+              <h3>Private by design</h3>
+              <p>Zero data retention, SOC 2 Type II, and per-tenant isolation out of the box.</p>
+            </article>
+            <article class="card">
+              <div class="card__icon">◎</div>
+              <h3>Observable</h3>
+              <p>Full traces, evals and guardrails. You always know what NOVA did and why.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 3 · HOW IT WORKS ============ -->
+      <section class="section section--left" data-section="2" data-accent="#9b8cff" data-robot="walk">
+        <div class="container">
+          <header class="section__head">
+            <span class="kicker">/ How it works</span>
+            <h2 class="display display--md">From idea to ship<br />in three moves.</h2>
+          </header>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num">01</span>
+              <div class="step__body">
+                <h3>Connect</h3>
+                <p>Hook up your repo, docs and tools. NOVA maps your entire workflow in minutes.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num">02</span>
+              <div class="step__body">
+                <h3>Direct</h3>
+                <p>Give it a goal in plain language. It builds a plan, asks the right questions, and gets to work.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num">03</span>
+              <div class="step__body">
+                <h3>Ship</h3>
+                <p>NOVA opens PRs, posts updates and learns from feedback — getting sharper every cycle.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ 4 · STATS ============ -->
+      <section class="section section--center" data-section="3" data-accent="#ff7ad9" data-robot="proud">
+        <div class="container">
+          <header class="section__head section__head--center">
+            <span class="kicker">/ The impact</span>
+            <h2 class="display display--md">Results that compound.</h2>
+          </header>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat__num" data-count="12">0</span><span class="stat__sym">×</span>
+              <span class="stat__label">faster shipping cycles</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="99.98" data-decimals="2">0</span><span class="stat__sym">%</span>
+              <span class="stat__label">task reliability</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="4.2" data-decimals="1">0</span><span class="stat__sym">M+</span>
+              <span class="stat__label">actions run monthly</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="38">0</span><span class="stat__sym">k</span>
+              <span class="stat__label">teams onboarded</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 5 · SHOWCASE / TESTIMONIAL ============ -->
+      <section class="section section--right" data-section="4" data-accent="#5b9dff" data-robot="point">
+        <div class="container showcase">
+          <blockquote class="quote">
+            <p class="quote__text">
+              “NOVA became the teammate we couldn't hire. It runs our release pipeline, drafts
+              changelogs and catches regressions before reviewers even open the PR. Our velocity
+              genuinely doubled.”
+            </p>
+            <footer class="quote__by">
+              <span class="quote__avatar">MR</span>
+              <span>
+                <strong>Mara Reyes</strong>
+                <em>VP Engineering, Lumen Labs</em>
+              </span>
+            </footer>
+          </blockquote>
+
+          <div class="logos">
+            <span>Trusted by teams at</span>
+            <ul>
+              <li>Lumen</li>
+              <li>Northwind</li>
+              <li>Aperture</li>
+              <li>Vertex</li>
+              <li>Helio</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 6 · CTA ============ -->
+      <section class="section section--cta" data-section="5" data-accent="#47e0ff" data-robot="celebrate">
+        <div class="container cta">
+          <h2 class="display display--lg">Put NOVA to work.</h2>
+          <p class="lede">
+            Spin up your first autonomous workflow in under five minutes. Free to start, no credit card.
+          </p>
+          <form class="cta__form" onsubmit="event.preventDefault();this.querySelector('button').textContent='On your way ✓';">
+            <input type="email" placeholder="you@company.com" aria-label="Work email" required />
+            <button type="submit" class="btn btn--primary btn--lg">Get started →</button>
+          </form>
+          <p class="cta__note">SOC 2 Type II · GDPR · 14-day Pro trial</p>
+        </div>
+      </section>
+
+      <!-- ============ FOOTER ============ -->
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__brand">
+            <span class="nav__name">NOVA</span>
+            <p>The autonomous intelligence layer.</p>
+          </div>
+          <div class="footer__cols">
+            <div>
+              <h4>Product</h4>
+              <a href="#features" data-scroll>Platform</a>
+              <a href="#how" data-scroll>How it works</a>
+              <a href="#cta" data-scroll>Pricing</a>
+            </div>
+            <div>
+              <h4>Company</h4>
+              <a href="#">About</a>
+              <a href="#">Careers</a>
+              <a href="#">Blog</a>
+            </div>
+            <div>
+              <h4>Legal</h4>
+              <a href="#">Privacy</a>
+              <a href="#">Security</a>
+              <a href="#">Terms</a>
+            </div>
+          </div>
+        </div>
+        <div class="container footer__bottom">
+          <span>© 2026 NOVA AI, Inc.</span>
+          <span>Built with three.js · GSAP · Lenis</span>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
